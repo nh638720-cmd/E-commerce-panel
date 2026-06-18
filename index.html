@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বই অর্ডার করুন</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f1e6;
+    --paper-deep: #ece3d1;
+    --ink: #2b261f;
+    --ink-soft: #5c5346;
+    --maroon: #7a2e2e;
+    --maroon-deep: #5c2222;
+    --gold: #a87b34;
+    --line: #d8cdb4;
+    --success-bg: #eef3e9;
+    --success-ink: #3f5c3a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    background-image:
+      radial-gradient(ellipse at top left, rgba(122,46,46,0.05), transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(168,123,52,0.06), transparent 50%);
+    color: var(--ink);
+    font-family: 'Hind Siliguri', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px 64px;
+  }
+
+  .sheet {
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .masthead {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .masthead .mark {
+    font-family: 'Tiro Bangla', serif;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+    color: var(--maroon);
+    text-transform: uppercase;
+    display: inline-block;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 14px;
+  }
+
+  .masthead h1 {
+    font-family: 'Tiro Bangla', serif;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+
+  .masthead p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .card {
+    background: var(--paper-deep);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 36px 30px;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.02), 0 18px 40px -28px rgba(43,38,31,0.4);
+    position: relative;
+  }
+
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 14px; left: 14px; right: 14px; bottom: 14px;
+    border: 1px solid rgba(122,46,46,0.12);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+
+  fieldset {
+    border: none;
+    margin: 0 0 26px;
+    padding: 0;
+  }
+
+  fieldset + fieldset {
+    border-top: 1px dashed var(--line);
+    padding-top: 22px;
+  }
+
+  legend {
+    font-family: 'Tiro Bangla', serif;
+    font-size: 13px;
+    color: var(--maroon);
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+    padding: 0;
+  }
+
+  .field {
+    margin-bottom: 16px;
+  }
+
+  .field:last-child { margin-bottom: 0; }
+
+  label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  label .opt {
+    font-weight: 400;
+    color: var(--ink-soft);
+    font-size: 12.5px;
+  }
+
+  input, textarea {
+    width: 100%;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 11px 13px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    color: var(--ink);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  textarea { resize: vertical; min-height: 64px; line-height: 1.5; }
+
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--maroon);
+    box-shadow: 0 0 0 3px rgba(122,46,46,0.1);
+  }
+
+  input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--maroon);
+    outline-offset: 1px;
+  }
+
+  .row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  @media (max-width: 480px) {
+    .row2 { grid-template-columns: 1fr; }
+    .card { padding: 28px 20px; }
+  }
+
+  .qty-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    width: 130px;
+  }
+
+  .qty-wrap button {
+    width: 38px;
+    height: 42px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--maroon);
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .qty-wrap button:first-child { border-radius: 3px 0 0 3px; }
+  .qty-wrap button:last-child { border-radius: 0 3px 3px 0; }
+  .qty-wrap button:hover { background: var(--line); }
+
+  .qty-wrap input {
+    text-align: center;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    width: 54px;
+    flex-shrink: 0;
+    padding: 11px 4px;
+  }
+
+  .hint {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: var(--maroon);
+    color: var(--paper);
+    border: none;
+    border-radius: 3px;
+    padding: 15px 20px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background 0.15s ease;
+    margin-top: 6px;
+  }
+
+  .submit-btn:hover { background: var(--maroon-deep); }
+  .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+  .footnote {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    margin-top: 20px;
+    line-height: 1.6;
+  }
+
+  .footnote strong { color: var(--ink); }
+
+  /* Success state */
+  .success-card {
+    display: none;
+    background: var(--success-bg);
+    border: 1px solid #c9d9bf;
+    border-radius: 4px;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .success-card .icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: var(--success-ink);
+    color: var(--success-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+  }
+
+  .success-card h2 {
+    font-family: 'Tiro Bangla', serif;
+    font-size: 24px;
+    color: var(--success-ink);
+    margin: 0 0 10px;
+  }
+
+  .success-card p {
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin: 0 0 18px;
+  }
+
+  .success-card .order-ref {
+    display: inline-block;
+    background: white;
+    border: 1px solid #c9d9bf;
+    border-radius: 3px;
+    padding: 8px 16px;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  .error-msg {
+    display: none;
+    background: #f6e6e0;
+    border: 1px solid #d9a98f;
+    color: var(--maroon-deep);
+    border-radius: 3px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .card, .success-card { animation: rise 0.5s ease both; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+  <div class="masthead">
+    <span class="mark">অর্ডার গ্রহণ ফর্ম</span>
+    <h1>আপনার বইটি খুঁজে দিন আমরা বুক করি, আপনি নিশ্চিন্তে থাকুন।</h1>
+    <p>ফর্ম পূরণ করুন — আমাদের টিম কনফার্ম করার জন্য আপনাকে কল করবে।</p>
+  </div>
+
+  <form id="order-form" class="card">
+
+    <div class="error-msg" id="error-box"></div>
+
+    <fieldset>
+      <legend>০১ — বইয়ের তথ্য</legend>
+
+      <div class="field">
+        <label for="book_name">বইয়ের নাম *</label>
+        <input type="text" id="book_name" name="book_name" placeholder="যেমনঃ পদ্মা নদীর মাজি" required>
+      </div>
+
+      <div class="field">
+        <label for="book_link">রকমারি লিংক <span class="opt">(থাকলে দিন, না থাকলে খালি রাখুন)</span></label>
+        <input type="url" id="book_link" name="book_link" placeholder="https://www.rokomari.com/book/...">
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="author">লেখকের নাম <span class="opt">(জানা থাকলে)</span></label>
+          <input type="text" id="author" name="author" placeholder="যেমনঃ মানিক বন্দ্যোপাধ্যায়">
+        </div>
+        <div class="field">
+          <label for="quantity">পরিমাণ *</label>
+          <div class="qty-wrap">
+            <button type="button" id="qty-minus" aria-label="কমান">−</button>
+            <input type="number" id="quantity" name="quantity" value="1" min="1" max="20" required>
+            <button type="button" id="qty-plus" aria-label="বাড়ান">+</button>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>০২ — আপনার তথ্য</legend>
+
+      <div class="field">
+        <label for="customer_name">পূর্ণ নাম *</label>
+        <input type="text" id="customer_name" name="customer_name" placeholder="আপনার নাম লিখুন" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">মোবাইল নম্বর *</label>
+        <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" pattern="^(\+?88)?01[3-9]\d{8}$" required>
+        <p class="hint">কনফার্মেশন কলের জন্য সঠিক নম্বর দিন।</p>
+      </div>
+
+      <div class="field">
+        <label for="address">সম্পূর্ণ ঠিকানা *</label>
+        <textarea id="address" name="address" placeholder="বাড়ি/ফ্ল্যাট নম্বর, রোড, এলাকা, থানা, জেলা" required></textarea>
+      </div>
+
+      <div class="field">
+        <label for="note">বিশেষ নির্দেশনা <span class="opt">(ঐচ্ছিক)</span></label>
+        <textarea id="note" name="note" placeholder="যেমনঃ বিকেলের পর কল করবেন"></textarea>
+      </div>
+    </fieldset>
+
+    <button type="submit" class="submit-btn" id="submit-btn">অর্ডারটি জমা দিন</button>
+
+    <p class="footnote">জমা দেওয়ার পর আমাদের টিম <strong>ফোন কলে</strong> অর্ডারটি যাচাই করে নিশ্চিত করবে।<br>পেমেন্ট পদ্ধতিঃ ক্যাশ অন ডেলিভারি।</p>
+  </form>
+
+  <div class="success-card" id="success-card">
+    <div class="icon">✓</div>
+    <h2>অর্ডারটি জমা হয়েছে</h2>
+    <p>ধন্যবাদ! আমাদের টিম শীঘ্রই আপনাকে কল করে অর্ডারটি নিশ্চিত করবে।</p>
+    <span class="order-ref" id="order-ref"></span>
+  </div>
+
+</div>
+
+<script>
+  const form = document.getElementById('order-form');
+  const submitBtn = document.getElementById('submit-btn');
+  const errorBox = document.getElementById('error-box');
+  const successCard = document.getElementById('success-card');
+  const orderRef = document.getElementById('order-ref');
+
+  // Quantity stepper
+  const qtyInput = document.getElementById('quantity');
+  document.getElementById('qty-plus').addEventListener('click', () => {
+    qtyInput.value = Math.min(20, (parseInt(qtyInput.value) || 1) + 1);
+  });
+  document.getElementById('qty-minus').addEventListener('click', () => {
+    qtyInput.value = Math.max(1, (parseInt(qtyInput.value) || 1) - 1);
+  });
+
+  // ===== IMPORTANT SETUP STEP =====
+  // Replace YOUR_FORM_ID below with the ID Formspree gives you after you
+  // create a free form at https://formspree.io
+  const FORMSPREE_ENDPOINT = "https://formspree.io/f/xdavvega";
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorBox.style.display = 'none';
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'জমা হচ্ছে...';
+
+    const formData = new FormData(form);
+    // A readable subject line for the email you receive
+    const ref = 'ORD-' + Date.now().toString().slice(-6);
+    formData.append('_subject', `নতুন বই অর্ডার — ${formData.get('book_name')} (${ref})`);
+    formData.append('order_ref', ref);
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      });
+
+      if (response.ok) {
+        form.style.display = 'none';
+        orderRef.textContent = 'অর্ডার রেফারেন্স: ' + ref;
+        successCard.style.display = 'block';
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch (err) {
+      errorBox.textContent = 'দুঃখিত, অর্ডারটি জমা দেওয়া যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।';
+      errorBox.style.display = 'block';
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'অর্ডারটি জমা দিন';
+    }
+  });
+</script>
+
+</body>
+</html>
+
