@@ -109,14 +109,14 @@
       adSortDir: -1,
       editingProductId: null,
       tempImageDataUrl: '',
-      storeName: 'Olshop Official',
-      storeNameBn: 'অলশপ অফিশিয়াল',
+      storeName: 'Akira Bangladesh',
+      storeNameBn: 'আকিরা বাংলাদেশ',
       adminName: 'Yoga Wibowo',
       adminNameBn: 'যোগা উইবোও',
       walletBalance: 493500,
       sellerScore: 125000,
       apiConfig: {
-        websiteUrl: 'https://olshop-store.example.com',
+        websiteUrl: 'akira_storefront_connected.html',
         webhookUrl: 'https://olshop-store.example.com/api/webhook',
         apiKey: 'ol_live_774920a1f8c',
         autoSync: true,
@@ -147,10 +147,22 @@
       ],
 
       products: [
-        { id: 'P101', name: 'Chair Comfort', nameBn: 'চেয়ার কমফোর্ট', code: 'OL-1001', category: 'Furniture', brand: 'Olhome', regularPrice: 5200, price: 4500, costPrice: 2900, stock: 64, lowStock: 10, weight: '4.5', sizes: ['Standard'], colors: ['Oak', 'Walnut'], desc: 'Ergonomic wooden lounge chair.', descBn: 'আরামদায়ক কাঠের লাউঞ্জ চেয়ার।', tags: 'chair, home', status: 'Published', syncWeb: true, img: '', sold: 142 },
-        { id: 'P102', name: 'Chair Labelis', nameBn: 'চেয়ার লেবেলিস', code: 'OL-1002', category: 'Furniture', brand: 'Olhome', regularPrice: 3800, price: 3200, costPrice: 2100, stock: 0, lowStock: 10, weight: '3.8', sizes: ['Standard'], colors: ['Cream'], desc: 'Minimalist dining & study chair.', descBn: 'মিনিমালিস্ট ডাইনিং ও স্টাডি চেয়ার।', tags: 'chair, study', status: 'Published', syncWeb: true, img: '', sold: 88 },
-        { id: 'P103', name: 'Classic Cotton Tee', nameBn: 'ক্লাসিক কটন টি-শার্ট', code: 'OL-2041', category: 'Apparel', brand: 'Olwear', regularPrice: 800, price: 650, costPrice: 390, stock: 240, lowStock: 20, weight: '0.25', sizes: ['S','M','L','XL'], colors: ['White', 'Black'], desc: 'Breathable 100% combed cotton.', descBn: '১০০% কম্বড কটন টি-শার্ট।', tags: 'shirt, fashion', status: 'Published', syncWeb: true, img: '', sold: 310 },
-        { id: 'P104', name: 'Smart Watch Pro', nameBn: 'স্মার্ট ওয়াচ প্রো', code: 'OL-3099', category: 'Electronics', brand: 'Oltech', regularPrice: 4200, price: 3490, costPrice: 2200, stock: 18, lowStock: 15, weight: '0.15', sizes: ['44mm'], colors: ['Midnight Blue'], desc: 'AMOLED fitness & call smartwatch.', descBn: 'অ্যামোলেড ফিটনেস স্মার্টওয়াচ।', tags: 'watch, smart', status: 'Blocked', syncWeb: false, img: '', sold: 54 }
+        { id: 'P-101', name: 'Adhunik Bangla Rachanabali (Hardcover)', nameBn: 'আধুনিক বাংলা রচনাবলি (হার্ডকভার)', author: 'হুমায়ূন আহমেদ', code: 'AK-101', category: 'বই', bookSub: 'রচনাসমগ্র/সংকলন', brand: 'Akira Books', regularPrice: 800, price: 650, costPrice: 420, stock: 35, lowStock: 5, weight: '0.6', sizes: ['Standard'], colors: ['Hardcover'], desc: 'Hardcover collection by Humayun Ahmed.', descBn: 'হুমায়ূন আহমেদের হার্ডকভার রচনাবলি সংকলন।', tags: 'book, bangla', badge: 'Best Seller', rating: 4.9, accent: '#c8102e', status: 'Published', syncWeb: true, img: '', sold: 142 },
+        { id: 'P-102', name: '20,000mAh 22.5W Fast Charge Power Bank', nameBn: '২০,০০০mAh ২২.৫W ফাস্ট চার্জ পাওয়ার ব্যাংক', code: 'AK-102', category: 'Power Bank', brand: 'Akira Tech', regularPrice: 2500, price: 2150, costPrice: 1450, stock: 22, lowStock: 5, weight: '0.4', sizes: ['Standard'], colors: ['Black'], desc: '22.5W PD fast charging power bank.', descBn: '২২.৫ ওয়াট ফাস্ট চার্জিং পাওয়ার ব্যাংক।', tags: 'power bank, tech', badge: 'Fast Charge', rating: 4.8, status: 'Published', syncWeb: true, img: '', sold: 94 },
+        { id: 'P-103', name: 'Sirat-e-Rasul (Complete Volume)', nameBn: 'সিরাতে রাসুল ﷺ (সম্পূর্ণ খণ্ড)', author: 'মাওলানা সাফিউর রহমান', code: 'AK-103', category: 'সিরাতে রাসুল ﷺ', bookSub: 'ইতিহাস ও ঐতিহ্য', brand: 'Akira Books', regularPrice: 1200, price: 980, costPrice: 620, stock: 18, lowStock: 5, weight: '0.9', sizes: ['Standard'], colors: ['Hardcover'], desc: 'Complete Seerah volume.', descBn: 'সিরাতে রাসুল ﷺ সম্পূর্ণ খণ্ড।', tags: 'sirah, islamic book', badge: 'Best Seller', rating: 5.0, accent: '#047857', status: 'Published', syncWeb: true, img: '', sold: 165 },
+        { id: 'P-104', name: 'Smart AMOLED Fitness Watch', nameBn: 'স্মার্ট অ্যামোলেড ফিটনেস ওয়াচ', code: 'AK-104', category: 'Wearable Technologies', brand: 'Akira Tech', regularPrice: 4100, price: 3490, costPrice: 2300, stock: 15, lowStock: 5, weight: '0.2', sizes: ['Standard'], colors: ['Midnight'], desc: 'AMOLED display fitness smartwatch.', descBn: 'অ্যামোলেড ডিসপ্লে স্মার্ট ফিটনেস ওয়াচ।', tags: 'watch, wearable', badge: 'New', rating: 4.7, status: 'Published', syncWeb: true, img: '', sold: 61 },
+        { id: 'P-105', name: 'University Admission Preparation Guide', nameBn: 'বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি গাইড', author: 'শিক্ষা গবেষণা পরিষদ', code: 'AK-105', category: 'ভর্তি পরীক্ষার প্রস্তুতি', bookSub: 'প্রফেশনাল, জা...', brand: 'Akira Books', regularPrice: 650, price: 540, costPrice: 350, stock: 40, lowStock: 8, weight: '0.7', sizes: ['Standard'], colors: ['Paperback'], desc: 'Complete university admission prep guide.', descBn: 'সম্পূর্ণ বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি গাইড।', tags: 'admission, book', badge: 'New Released', rating: 4.8, accent: '#1d4ed8', status: 'Published', syncWeb: true, img: '', sold: 112 },
+        { id: 'P-106', name: 'Wireless ANC Studio Headphones', nameBn: 'ওয়্যারলেস এএনসি স্টুডিও হেডফোন', code: 'AK-106', category: 'Sound and Audio System', brand: 'Akira Audio', regularPrice: 3400, price: 2890, costPrice: 1900, stock: 12, lowStock: 4, weight: '0.5', sizes: ['Standard'], colors: ['Matte Black'], desc: 'Active noise cancelling wireless headphones.', descBn: 'অ্যাক্টিভ নয়েজ ক্যানসেলিং ওয়্যারলেস হেডফোন।', tags: 'audio, headphones', badge: 'Hot Deal', rating: 4.7, status: 'Published', syncWeb: true, img: '', sold: 78 },
+        { id: 'P-107', name: 'Premium Cotton Polo & Crew T-Shirt', nameBn: 'প্রিমিয়াম কটন পোলো ও ক্রু টি-শার্ট', code: 'AK-107', category: 'T-shirt', brand: 'Akira Fashion', regularPrice: 750, price: 590, costPrice: 340, stock: 50, lowStock: 10, weight: '0.25', sizes: ['M', 'L', 'XL'], colors: ['Black', 'White'], desc: 'Breathable premium cotton t-shirt.', descBn: 'আরামদায়ক প্রিমিয়াম কটন টি-শার্ট।', tags: 'tshirt, fashion', badge: 'Comfort', rating: 4.6, status: 'Published', syncWeb: true, img: '', sold: 210 },
+        { id: 'P-108', name: 'Digital Blood Pressure Monitor', nameBn: 'ডিজিটাল ব্লাড প্রেশার মনিটর', code: 'AK-108', category: 'Medical Devices & Accessories', brand: 'Akira Care', regularPrice: 2200, price: 1850, costPrice: 1200, stock: 20, lowStock: 5, weight: '0.4', sizes: ['Standard'], colors: ['White'], desc: 'Accurate automatic digital BP monitor.', descBn: 'নির্ভুল অটোমেটিক ডিজিটাল বিপি মনিটর।', tags: 'medical, bp', badge: 'Verified', rating: 4.9, status: 'Published', syncWeb: true, img: '', sold: 49 },
+        { id: 'B-201', name: 'Kids Story & Science Collection', nameBn: 'শিশু-কিশোর গল্প ও বিজ্ঞান সমগ্র', author: 'মুহম্মদ জাফর ইকবাল', code: 'AK-201', category: 'বই', bookSub: 'শিশু-কিশোর বই', brand: 'Akira Books', regularPrice: 525, price: 420, costPrice: 280, stock: 28, lowStock: 5, weight: '0.4', sizes: ['Standard'], colors: ['Paperback'], desc: 'Youth science fiction & stories.', descBn: 'কিশোর গল্প ও বিজ্ঞান সমগ্র।', tags: 'book, kids', badge: 'Best Seller', rating: 4.9, accent: '#ea580c', status: 'Published', syncWeb: true, img: '', sold: 88 },
+        { id: 'B-202', name: 'Misir Ali Collection & Mystery Tales', nameBn: 'মিসির আলি সমগ্র ও রহস্য কাহিনী', author: 'হুমায়ূন আহমেদ', code: 'AK-202', category: 'বই', bookSub: 'রহস্য, গোয়েন্দা...', brand: 'Akira Books', regularPrice: 700, price: 560, costPrice: 360, stock: 24, lowStock: 5, weight: '0.5', sizes: ['Standard'], colors: ['Hardcover'], desc: 'Classic psychological mystery collection.', descBn: 'মিসির আলি সমগ্র ও রহস্য কাহিনী।', tags: 'book, mystery', badge: 'Best Seller', rating: 4.9, accent: '#334155', status: 'Published', syncWeb: true, img: '', sold: 102 },
+        { id: 'B-203', name: 'Seven Tales of History & Heritage', nameBn: 'ইতিহাস ও ঐতিহ্যের সাতকাহন', author: 'আবুল মোমেন', code: 'AK-203', category: 'বই', bookSub: 'ইতিহাস ও ঐতিহ্য', brand: 'Akira Books', regularPrice: 600, price: 480, costPrice: 310, stock: 19, lowStock: 5, weight: '0.4', sizes: ['Standard'], colors: ['Hardcover'], desc: 'History & heritage anthology.', descBn: 'ইতিহাস ও ঐতিহ্যের সাতকাহন।', tags: 'book, history', badge: 'New Released', rating: 4.8, accent: '#b45309', status: 'Published', syncWeb: true, img: '', sold: 44 },
+        { id: 'B-204', name: 'Selected Short Stories & Novels', nameBn: 'ছোটগল্প ও উপন্যাসের নির্বাচিত সংকলন', author: 'সৈয়দ ওয়ালীউল্লাহ', code: 'AK-204', category: 'বই', bookSub: 'গল্প', brand: 'Akira Books', regularPrice: 480, price: 390, costPrice: 250, stock: 31, lowStock: 5, weight: '0.35', sizes: ['Standard'], colors: ['Paperback'], desc: 'Classic Bengali short stories.', descBn: 'ছোটগল্প ও উপন্যাসের নির্বাচিত সংকলন।', tags: 'book, story', badge: 'Best Seller', rating: 4.8, accent: '#6d28d9', status: 'Published', syncWeb: true, img: '', sold: 57 },
+        { id: 'B-205', name: 'Essays & Modern Thought', nameBn: 'প্রবন্ধ ও আধুনিক চিন্তাভাবনা', author: 'আহমদ ছফা', code: 'AK-205', category: 'বই', bookSub: 'প্রবন্ধ', brand: 'Akira Books', regularPrice: 550, price: 450, costPrice: 290, stock: 16, lowStock: 5, weight: '0.35', sizes: ['Standard'], colors: ['Paperback'], desc: 'Thought-provoking modern essays.', descBn: 'প্রবন্ধ ও আধুনিক চিন্তাভাবনা।', tags: 'book, essay', badge: 'New Released', rating: 4.7, accent: '#0f766e', status: 'Published', syncWeb: true, img: '', sold: 36 },
+        { id: 'B-206', name: 'Best World Literature Translations', nameBn: 'বিশ্বসাহিত্যের সেরা অনুবাদ সিরিজ', author: 'খসরু চৌধুরী', code: 'AK-206', category: 'বই', bookSub: 'অনুবাদ', brand: 'Akira Books', regularPrice: 640, price: 510, costPrice: 330, stock: 21, lowStock: 5, weight: '0.4', sizes: ['Standard'], colors: ['Paperback'], desc: 'World literature translated into Bangla.', descBn: 'বিশ্বসাহিত্যের সেরা অনুবাদ সিরিজ।', tags: 'book, translation', badge: 'New Released', rating: 4.8, accent: '#be123c', status: 'Published', syncWeb: true, img: '', sold: 41 },
+        { id: 'B-207', name: 'Travelogues & Overseas Diaries', nameBn: 'ভ্রমণ ও প্রবাসের দিনলিপি', author: 'সৈয়দ মুজতবা আলী', code: 'AK-207', category: 'বই', bookSub: 'ভ্রমণ ও প্রবাস', brand: 'Akira Books', regularPrice: 450, price: 360, costPrice: 230, stock: 27, lowStock: 5, weight: '0.3', sizes: ['Standard'], colors: ['Paperback'], desc: 'Travel essays and diaries.', descBn: 'ভ্রমণ ও প্রবাসের দিনলিপি।', tags: 'book, travel', badge: 'Best Seller', rating: 4.9, accent: '#0369a1', status: 'Published', syncWeb: true, img: '', sold: 66 },
+        { id: 'B-208', name: 'Liberation War Documents & Memoirs', nameBn: 'মুক্তিযুদ্ধের দলিল ও স্মৃতিকথা', author: 'রশিদ হায়দার', code: 'AK-208', category: 'বই', bookSub: 'মুক্তিযুদ্ধ', brand: 'Akira Books', regularPrice: 750, price: 620, costPrice: 400, stock: 14, lowStock: 4, weight: '0.6', sizes: ['Standard'], colors: ['Hardcover'], desc: 'Historical documents and memoirs.', descBn: 'মুক্তিযুদ্ধের দলিল ও স্মৃতিকথা।', tags: 'book, liberation war', badge: 'Best Seller', rating: 5.0, accent: '#991b1b', status: 'Published', syncWeb: true, img: '', sold: 73 }
       ],
 
       orders: [
@@ -354,24 +366,344 @@
     function f(obj, key) { return state.lang === 'bn' ? (obj[key + 'Bn'] || obj[key]) : obj[key]; }
     function trVal(v) { return state.lang === 'bn' ? (MAP_BN[v] || v) : v; }
 
-    function syncToMainWebsite(msg) {
-      const payload = { timestamp: new Date().toISOString(), currency: 'BDT', storeName: state.storeName, products: state.products.filter(p => p.syncWeb && p.status === 'Published'), vouchers: state.vouchers.filter(v => v.active), orders: state.orders };
+    state.customers = state.customers || [];
+    state.subscribers = state.subscribers || [];
+    state.storeConfig = state.storeConfig || {
+      paymentNumber: '01870108221',
+      dhakaCharge: 70,
+      outsideDhakaCharge: 120
+    };
+    const AKIRA_CATEGORIES_32 = ['বই','Electronics','সিরাতে রাসুল ﷺ','Ebook','Beauty & Health','Audiobook','ভর্তি পরীক্ষার প্রস্তুতি','Stationery','Gift Voucher','Groceries','Science Kit','Islamic','Mother, Baby & Kids','Sound and Audio System','Wearable Technologies','Power Bank','Appliances','Medical Devices & Accessories','Phone, Tab and Accessories','পশ্চিমবঙ্গের বই','Kitchen & Dining','Automotive & Motors','Fashion','Tools, DIY & Outdoor','Computer Component','Bedding & Bath','Furniture & Decor','Food Products','Sports & Outdoors','Bags','Travel Accessories','T-shirt','Furniture','Apparel'];
+    state.connectedStatus = { online: false, peer: 'Akira Storefront', lastHeartbeat: null };
+
+
+    const DEFAULT_API_BASE = (location.protocol.startsWith('http') && location.host) ? `${location.origin}/api` : 'http://localhost:4000/api';
+    state.apiConfig.apiBaseUrl = state.apiConfig.apiBaseUrl || DEFAULT_API_BASE;
+    state.apiOnline = false;
+
+    async function apiRequest(path, method = 'GET', body = null) {
+      const base = (state.apiConfig.apiBaseUrl || DEFAULT_API_BASE).replace(/\/+$/, '');
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 2200);
+      try {
+        const res = await fetch(`${base}${path}`, {
+          method,
+          headers: { 'Content-Type': 'application/json', 'X-API-Key': state.apiConfig.apiKey || '' },
+          body: body ? JSON.stringify(body) : undefined,
+          signal: controller.signal
+        });
+        clearTimeout(timer);
+        if (!res.ok) return null;
+        const data = await res.json();
+        state.apiOnline = true;
+        return data;
+      } catch (e) {
+        clearTimeout(timer);
+        state.apiOnline = false;
+        return null;
+      }
+    }
+
+    async function checkApiHealth(notify = false) {
+      const data = await apiRequest('/health', 'GET');
+      if (data && data.ok) {
+        state.apiOnline = true;
+        state.connectedStatus.online = true;
+        state.connectedStatus.lastHeartbeat = new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+        if (notify) showToast(state.lang==='bn' ? 'রিয়েল REST API সার্ভার লাইভ কানেক্টেড!' : 'Live REST API server connected!');
+        await pullFromApiServer();
+      } else {
+        state.apiOnline = false;
+        if (notify) showToast(state.lang==='bn' ? 'API সার্ভার বন্ধ (লোকাল ব্রিজ চালু আছে)' : 'API offline — using local bridge fallback');
+      }
+      if (state.currentGroup === 'shop') { renderMainContent(); lucide.createIcons(); }
+    }
+
+    async function pullFromApiServer() {
+      const data = await apiRequest('/sync', 'GET');
+      if (!data || !data.ok) return false;
+      if (Array.isArray(data.products) && data.products.length) {
+        data.products.forEach(ap => {
+          const i = state.products.findIndex(p => p.id === ap.id);
+          if (i >= 0) state.products[i] = { ...state.products[i], ...ap };
+          else state.products.unshift(ap);
+        });
+      }
+      if (Array.isArray(data.orders)) mergeOrdersIntoAdmin(data.orders);
+      if (Array.isArray(data.customers)) state.customers = data.customers;
+      if (Array.isArray(data.subscribers)) state.subscribers = data.subscribers;
+      if (Array.isArray(data.messages)) {
+        data.messages.forEach(em => {
+          const idx = state.messages.findIndex(m => m.id === em.id);
+          if (idx === -1) state.messages.unshift(em);
+          else state.messages[idx] = { ...state.messages[idx], ...em };
+        });
+      }
+      if (data.storeConfig) state.storeConfig = { ...state.storeConfig, ...data.storeConfig };
+      render();
+      return true;
+    }
+
+    function pushProductToApi(item) {
+      apiRequest('/products', 'POST', item);
+    }
+    function deleteProductFromApi(id) {
+      apiRequest('/products/' + encodeURIComponent(id), 'DELETE');
+    }
+    function patchOrderOnApi(id, patch) {
+      apiRequest('/orders/' + encodeURIComponent(id), 'PATCH', patch);
+    }
+    function replyMessageOnApi(id, replyText) {
+      apiRequest('/messages/' + encodeURIComponent(id), 'PATCH', { replyText, replied: true });
+    }
+    function saveConfigOnApi() {
+      apiRequest('/config', 'PUT', state.storeConfig);
+    }
+    function pushVoucherToApi(v) { apiRequest('/vouchers', 'POST', v); }
+    function patchVoucherOnApi(code, patch) { apiRequest('/vouchers/' + encodeURIComponent(code), 'PATCH', patch); }
+    function patchCampaignOnApi(id, patch) { apiRequest('/campaigns/' + encodeURIComponent(id), 'PATCH', patch); }
+
+    let adminSse = null;
+    function connectAdminRealtimeStream() {
+      if (adminSse) { try { adminSse.close(); } catch (e) {} }
+      const base = (state.apiConfig.apiBaseUrl || DEFAULT_API_BASE).replace(/\/+$/, '');
+      try {
+        adminSse = new EventSource(`${base}/events`);
+        adminSse.onmessage = async (ev) => {
+          try {
+            const msg = JSON.parse(ev.data || '{}');
+            if (msg.type === 'CONNECTED') {
+              state.apiOnline = true;
+              state.connectedStatus.online = true;
+              return;
+            }
+            if (msg.type === 'DB_UPDATED' || msg.type === 'VOUCHER_UPDATED' || msg.type === 'CAMPAIGN_UPDATED') {
+              await pullFromApiServer();
+            }
+          } catch (e) {}
+        };
+        adminSse.onerror = () => {
+          try { adminSse.close(); } catch (e) {}
+          adminSse = null;
+        };
+      } catch (e) {}
+    }
+
+    function readSharedStore() {
+      try {
+        const raw = localStorage.getItem(SYNC_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) { return {}; }
+    }
+
+    function normalizeOrderFromStore(o) {
+      if (!o || !o.id) return null;
+      const itemsText = Array.isArray(o.items) && o.items.length
+        ? o.items.map(i => `${i.title || i.name || 'Item'} (x${i.qty || 1})`).join(', ')
+        : (o.item || 'Website Item');
+      const custName = o.customer || o.customerName || 'Online Buyer';
+      const isPaid = o.payment === 'Paid' || (o.paymentMethod && o.paymentMethod !== 'Cash on Delivery' && (o.trxId || '').length > 0);
+      const rawStatus = o.status || 'Processing';
+      const mappedStatus = (rawStatus === 'Order Placed' || rawStatus === 'Confirmed & Processing') ? 'Processing' : rawStatus;
+      return {
+        ...o,
+        id: o.id,
+        customer: custName,
+        customerBn: o.customerBn || custName,
+        item: o.item || itemsText,
+        itemBn: o.itemBn || itemsText,
+        courier: o.courier || (o.zone === 'outside_dhaka' ? 'RedX' : 'Steadfast'),
+        courierBn: o.courierBn || (o.zone === 'outside_dhaka' ? 'রেডএক্স' : 'স্টেডফাস্ট'),
+        total: Number(o.total || 0),
+        payment: isPaid ? 'Paid' : (o.payment || 'Not yet paid'),
+        status: mappedStatus,
+        date: o.date || (o.createdAt ? new Date(o.createdAt).toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' }) : '17 Dec 2026'),
+        dateBn: o.dateBn || n(o.date || '17 Dec 2026')
+      };
+    }
+
+    function mergeOrdersIntoAdmin(incomingOrders) {
+      if (!Array.isArray(incomingOrders)) return false;
+      let changed = false;
+      incomingOrders.forEach(raw => {
+        const norm = normalizeOrderFromStore(raw);
+        if (!norm) return;
+        const idx = state.orders.findIndex(x => x.id === norm.id);
+        if (idx === -1) {
+          state.orders.unshift(norm);
+          changed = true;
+        }
+      });
+      return changed;
+    }
+
+    function hydrateFromSharedStore() {
+      const existing = readSharedStore();
+      if (Array.isArray(existing.orders)) mergeOrdersIntoAdmin(existing.orders);
+      if (Array.isArray(existing.customers)) state.customers = existing.customers;
+      if (Array.isArray(existing.subscribers)) state.subscribers = existing.subscribers;
+      if (existing.storeConfig && typeof existing.storeConfig === 'object') state.storeConfig = { ...state.storeConfig, ...existing.storeConfig };
+      if (Array.isArray(existing.messages)) {
+        existing.messages.forEach(em => {
+          if (!em || !em.id) return;
+          const idx = state.messages.findIndex(m => m.id === em.id);
+          if (idx === -1) state.messages.unshift(em);
+          else if (em.replyText && !state.messages[idx].replyText) {
+            state.messages[idx].replyText = em.replyText;
+            state.messages[idx].replied = !!em.replied;
+          }
+        });
+      }
+      if (Array.isArray(existing.products) && existing.products.length > 0 && existing.source === 'admin') {
+        existing.products.forEach(ep => {
+          const i = state.products.findIndex(p => p.id === ep.id);
+          if (i >= 0) state.products[i] = { ...state.products[i], ...ep };
+        });
+      }
+      if (existing.lastStorePing) {
+        state.connectedStatus.online = (Date.now() - existing.lastStorePing) < 60000;
+        state.connectedStatus.lastHeartbeat = new Date(existing.lastStorePing).toLocaleTimeString('en-US', { hour:'2-digit', minute:'2-digit' });
+      }
+    }
+
+    function broadcastSyncEvent(type, payload) {
+      if (syncChannel) { try { syncChannel.postMessage({ type, source: 'admin', payload }); } catch (e) {} }
+      try {
+        if (window.opener && !window.opener.closed) window.opener.postMessage({ type, source: 'admin', payload }, '*');
+        if (window.parent && window.parent !== window) window.parent.postMessage({ type, source: 'admin', payload }, '*');
+      } catch (e) {}
+    }
+
+    function syncToMainWebsite(msg, eventType = 'CATALOG_SYNC') {
+      const existing = readSharedStore();
+      const publishedProducts = state.products.filter(p => p.syncWeb !== false && p.status === 'Published').map(p => ({
+        ...p,
+        title: p.nameBn || p.name,
+        oldPrice: p.regularPrice || null,
+        rating: p.rating || 4.8,
+        badge: p.badge || 'Featured'
+      }));
+      const mergedOrders = [...state.orders];
+      const payload = {
+        ...existing,
+        timestamp: new Date().toISOString(),
+        source: 'admin',
+        currency: 'BDT',
+        storeName: state.storeName,
+        products: publishedProducts,
+        allProducts: state.products,
+        vouchers: state.vouchers.filter(v => v.active),
+        campaigns: state.campaigns.filter(c => c.joined),
+        storeConfig: state.storeConfig,
+        messages: state.messages,
+        subscribers: state.subscribers,
+        orders: mergedOrders,
+        customers: state.customers.length ? state.customers : (existing.customers || [])
+      };
       try { localStorage.setItem(SYNC_KEY, JSON.stringify(payload)); } catch (e) {}
-      if (syncChannel) { try { syncChannel.postMessage({ type: 'CATALOG_SYNC', payload }); } catch (e) {} }
+      broadcastSyncEvent(eventType, payload);
       state.apiConfig.lastSync = new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
       state.apiConfig.lastSyncBn = n(state.apiConfig.lastSync);
       if (msg) showToast(msg);
     }
 
-    if (syncChannel) {
-      syncChannel.onmessage = ev => {
-        if (ev.data && ev.data.type === 'NEW_WEBSITE_ORDER' && ev.data.order) {
-          state.orders.unshift(ev.data.order);
-          render();
-          showToast(state.lang==='bn' ? 'ওয়েবসাইট থেকে নতুন অর্ডার এসেছে!' : 'New live order from website!');
-        }
-      };
+    function pingStorefront() {
+      const existing = readSharedStore();
+      existing.lastAdminPing = Date.now();
+      try { localStorage.setItem(SYNC_KEY, JSON.stringify(existing)); } catch (e) {}
+      broadcastSyncEvent('SYNC_PING', { ts: Date.now() });
+      showToast(state.lang==='bn' ? 'আকিরা স্টোরফ্রন্টে সিগন্যাল পাঠানো হয়েছে...' : 'Ping sent to Akira storefront...');
     }
+
+    function handleIncomingSyncMessage(data) {
+      if (!data || data.source === 'admin') return;
+      if (data.type === 'SYNC_PING') {
+        state.connectedStatus.online = true;
+        state.connectedStatus.lastHeartbeat = new Date().toLocaleTimeString('en-US', { hour:'2-digit', minute:'2-digit' });
+        broadcastSyncEvent('SYNC_PONG', { ts: Date.now() });
+        syncToMainWebsite();
+        if (state.currentGroup === 'shop') { renderMainContent(); lucide.createIcons(); }
+        return;
+      }
+      if (data.type === 'SYNC_PONG') {
+        state.connectedStatus.online = true;
+        state.connectedStatus.lastHeartbeat = new Date().toLocaleTimeString('en-US', { hour:'2-digit', minute:'2-digit' });
+        showToast(state.lang==='bn' ? 'আকিরা স্টোরফ্রন্ট লাইভ কানেক্টেড!' : 'Akira storefront is live connected!');
+        if (state.currentGroup === 'shop') { renderMainContent(); lucide.createIcons(); }
+        return;
+      }
+      if (data.type === 'NEW_WEBSITE_ORDER' && data.order) {
+        const norm = normalizeOrderFromStore(data.order);
+        if (norm && !state.orders.some(o => o.id === norm.id)) {
+          state.orders.unshift(norm);
+          if (Array.isArray(norm.items)) {
+            norm.items.forEach(it => {
+              const prod = state.products.find(p => p.id === it.id);
+              if (prod) prod.stock = Math.max(0, (prod.stock || 0) - (it.qty || 1));
+            });
+          }
+          syncToMainWebsite();
+          render();
+          showToast(state.lang==='bn' ? `নতুন লাইভ অর্ডার #${n(norm.id)} এসেছে!` : `New live order #${norm.id} received!`);
+        }
+        return;
+      }
+      if (data.payload) {
+        let updated = false;
+        if (Array.isArray(data.payload.orders)) {
+          updated = mergeOrdersIntoAdmin(data.payload.orders) || updated;
+          // Deduct stock if new order arrived via payload
+          if (data.type === 'ORDER_PLACED' && data.payload.orders[0] && Array.isArray(data.payload.orders[0].items)) {
+            data.payload.orders[0].items.forEach(it => {
+              const prod = state.products.find(p => p.id === it.id);
+              if (prod) prod.stock = Math.max(0, (prod.stock || 0) - (it.qty || 1));
+            });
+          }
+        }
+        if (Array.isArray(data.payload.customers)) {
+          state.customers = data.payload.customers;
+          updated = true;
+        }
+        if (Array.isArray(data.payload.subscribers)) {
+          state.subscribers = data.payload.subscribers;
+          updated = true;
+        }
+        if (Array.isArray(data.payload.messages)) {
+          data.payload.messages.forEach(em => {
+            if (!em || !em.id) return;
+            if (!state.messages.some(m => m.id === em.id)) {
+              state.messages.unshift(em);
+              updated = true;
+            }
+          });
+        }
+        state.connectedStatus.online = true;
+        state.connectedStatus.lastHeartbeat = new Date().toLocaleTimeString('en-US', { hour:'2-digit', minute:'2-digit' });
+        if (updated) {
+          render();
+          if (data.type === 'ORDER_PLACED') {
+            showToast(state.lang==='bn' ? 'আকিরা ওয়েবসাইট থেকে নতুন অর্ডার যুক্ত হয়েছে!' : 'New order synced from Akira storefront!');
+          } else if (data.type === 'CUSTOMER_REGISTERED') {
+            showToast(state.lang==='bn' ? 'নতুন ক্রেতা রেজিস্টার করেছেন!' : 'New customer synced from storefront!');
+          } else if (data.type === 'BUYER_MESSAGE') {
+            showToast(state.lang==='bn' ? 'আকিরা ওয়েবসাইট থেকে নতুন ক্রেতা মেসেজ এসেছে!' : 'New buyer support message from Akira!');
+          } else if (data.type === 'NEWSLETTER_SUBSCRIBED') {
+            showToast(state.lang==='bn' ? 'নতুন নিউজলেটার সাবস্ক্রাইবার যুক্ত হয়েছেন!' : 'New newsletter subscriber!');
+          }
+        }
+      }
+    }
+
+    if (syncChannel) { syncChannel.onmessage = ev => handleIncomingSyncMessage(ev.data); }
+    window.addEventListener('storage', ev => {
+      if (ev.key === SYNC_KEY && ev.newValue) {
+        try {
+          const parsed = JSON.parse(ev.newValue);
+          if (parsed && parsed.source !== 'admin') handleIncomingSyncMessage({ type: 'STORE_UPDATED', source: 'store', payload: parsed });
+        } catch (e) {}
+      }
+    });
+    window.addEventListener('message', ev => { handleIncomingSyncMessage(ev.data); });
 
     let activeCharts = [];
     function destroyCharts() { activeCharts.forEach(c => c.destroy()); activeCharts = []; }
@@ -665,8 +997,8 @@
         </div>
       `;
     }
-    function toggleOrderPayment(id) { const o = state.orders.find(x => x.id === id); if (o) { o.payment = o.payment === 'Paid' ? 'Not yet paid' : 'Paid'; syncToMainWebsite(); renderMainContent(); lucide.createIcons(); } }
-    function updateOrderStatus(id, st) { const o = state.orders.find(x => x.id === id); if (o) { o.status = st; syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'স্ট্যাটাস আপডেট হয়েছে':'Status updated'); } }
+    function toggleOrderPayment(id) { const o = state.orders.find(x => x.id === id); if (o) { o.payment = o.payment === 'Paid' ? 'Not yet paid' : 'Paid'; patchOrderOnApi(id, { payment: o.payment }); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); } }
+    function updateOrderStatus(id, st) { const o = state.orders.find(x => x.id === id); if (o) { o.status = st; patchOrderOnApi(id, { status: st }); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'স্ট্যাটাস আপডেট হয়েছে':'Status updated'); } }
 
     // ==================== PRODUCTS ====================
     function renderProductsView() {
@@ -722,7 +1054,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div><label class="block font-semibold text-slate-600 mb-1">${t('skuLabel')}</label><div class="flex gap-1"><input id="fp-code" required value="${p?p.code:''}" class="w-full px-3 py-2 rounded-xl border border-slate-200" /><button type="button" onclick="document.getElementById('fp-code').value='OL-'+Math.floor(1000+Math.random()*9000)" class="px-2.5 rounded-xl bg-slate-100 font-semibold">${t('autoGen')}</button></div></div>
-            <div><label class="block font-semibold text-slate-600 mb-1">${t('category')}</label><select id="fp-cat" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">${['Furniture','Apparel','Electronics'].map(c=>`<option value="${c}" ${p&&p.category===c?'selected':''}>${trVal(c)}</option>`).join('')}</select></div>
+            <div><label class="block font-semibold text-slate-600 mb-1">${t('category')}</label><select id="fp-cat" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">${AKIRA_CATEGORIES_32.map(c=>`<option value="${c}" ${p&&p.category===c?'selected':''}>${trVal(c)}</option>`).join('')}</select></div>
             <div><label class="block font-semibold text-slate-600 mb-1">${t('brandLabel')}</label><input id="fp-brand" value="${p?(p.brand||''):''}" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
           </div>
           <div class="grid grid-cols-3 gap-3">
@@ -782,12 +1114,13 @@
         tags: document.getElementById('fp-tags').value.trim(), status: document.getElementById('fp-status').value,
         syncWeb: document.getElementById('fp-sync').checked, img: state.tempImageDataUrl, sold: 0
       };
-      if (state.editingProductId) { const i = state.products.findIndex(x => x.id === state.editingProductId); if (i >= 0) state.products[i] = item; }
+      if (state.editingProductId) { const i = state.products.findIndex(x => x.id === state.editingProductId); if (i >= 0) { state.products[i] = item; pushProductToApi(item); } }
       else state.products.unshift(item);
+      pushProductToApi(item);
       closeModal(); syncToMainWebsite(); renderMainContent(); lucide.createIcons();
       showToast(state.lang==='bn' ? 'পণ্য সংরক্ষিত ও সিঙ্ক হয়েছে!' : 'Product saved & synced!');
     }
-    function deleteProduct(id) { state.products = state.products.filter(p => p.id !== id); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'পণ্য মুছে ফেলা হয়েছে':'Product deleted'); }
+    function deleteProduct(id) { state.products = state.products.filter(p => p.id !== id); deleteProductFromApi(id); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'পণ্য মুছে ফেলা হয়েছে':'Product deleted'); }
 
     // ==================== PROMOTIONS, VOUCHERS & CAMPAIGNS ====================
     function renderPromotionView() {
@@ -799,7 +1132,7 @@
               ${state.campaigns.map((c, idx) => `
                 <div class="p-4 rounded-2xl border border-slate-200/80 bg-[#F9FAFB] flex items-center justify-between">
                   <div><div class="font-bold text-sm text-slate-900">${f(c,'name')}</div><div class="text-slate-500 mt-0.5">${n(c.commission)}</div></div>
-                  <button type="button" onclick="state.campaigns[${idx}].joined=!state.campaigns[${idx}].joined; renderMainContent(); lucide.createIcons();" class="px-3.5 py-1.5 rounded-xl font-semibold ${c.joined?'bg-emerald-50 text-emerald-700':'bg-blue-600 text-white'}">${c.joined?t('joinedCampaign'):t('joinCampaign')}</button>
+                  <button type="button" onclick="state.campaigns[${idx}].joined=!state.campaigns[${idx}].joined; patchCampaignOnApi(state.campaigns[${idx}].id, { joined: state.campaigns[${idx}].joined }); syncToMainWebsite(); renderMainContent(); lucide.createIcons();" class="px-3.5 py-1.5 rounded-xl font-semibold ${c.joined?'bg-emerald-50 text-emerald-700':'bg-blue-600 text-white'}">${c.joined?t('joinedCampaign'):t('joinCampaign')}</button>
                 </div>
               `).join('')}
             </div>
@@ -814,7 +1147,7 @@
               ${state.vouchers.map((v, idx) => `
                 <div class="p-4 rounded-2xl border border-slate-200/80 bg-[#F9FAFB] flex items-center justify-between">
                   <div><div class="font-bold text-sm text-slate-900">${v.code} · <span class="text-blue-600">${f(v,'discount')}</span></div><div class="text-slate-500 mt-0.5">${money(v.minSpend)}</div></div>
-                  <button type="button" onclick="state.vouchers[${idx}].active=!state.vouchers[${idx}].active; syncToMainWebsite(); renderMainContent(); lucide.createIcons();" class="px-3 py-1 rounded-full font-semibold ${v.active?'bg-emerald-50 text-emerald-700':'bg-slate-200 text-slate-600'}">${v.active?t('active'):t('paused')}</button>
+                  <button type="button" onclick="state.vouchers[${idx}].active=!state.vouchers[${idx}].active; patchVoucherOnApi(state.vouchers[${idx}].code, { active: state.vouchers[${idx}].active }); syncToMainWebsite(); renderMainContent(); lucide.createIcons();" class="px-3 py-1 rounded-full font-semibold ${v.active?'bg-emerald-50 text-emerald-700':'bg-slate-200 text-slate-600'}">${v.active?t('active'):t('paused')}</button>
                 </div>
               `).join('')}
             </div>
@@ -836,7 +1169,7 @@
         </div>
       `;
     }
-    function addVoucher() { state.vouchers.unshift({ code:'SAVE'+Math.floor(10+Math.random()*89), discount:'15% OFF', discountBn:'১৫% ছাড়', minSpend:800, active:true }); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'নতুন ভাউচার তৈরি হয়েছে':'New voucher created'); }
+    function addVoucher() { const nv = { code:'SAVE'+Math.floor(10+Math.random()*89), discount:'15% OFF', discountBn:'১৫% ছাড়', minSpend:800, active:true }; state.vouchers.unshift(nv); pushVoucherToApi(nv); syncToMainWebsite(); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'নতুন ভাউচার তৈরি হয়েছে':'New voucher created'); }
     function addSampleAd() { state.ads.unshift({ id:'AD'+Date.now(), name:'Smart Watch Promo', nameBn:'স্মার্ট ওয়াচ প্রোমো', duration:'7 Days', durationBn:'৭ দিন', placement:'Search', placementBn:'সার্চ', subPlace:'Product', subPlaceBn:'পণ্য', modal:'Daily ৳300', modalBn:'দৈনিক ৳৩০০', viewed:120, viewTrend:15, clicked:24, clickTrend:18, ctr:'5.10%', ctrTrend:'+2.1%', cost:300, costTrend:'+5%', sale:10470, saleTrend:'+45%', checked:false, icon:'watch', bg:'bg-blue-50 text-blue-700' }); renderMainContent(); lucide.createIcons(); showToast(state.lang==='bn'?'নতুন বিজ্ঞাপন যোগ হয়েছে':'New ad campaign added'); }
 
     // ==================== PURCHASE & STOCK INWARD ====================
@@ -866,7 +1199,7 @@
       if (!po || po.status === 'Received') return;
       po.status = 'Received';
       const prod = state.products.find(p => p.id === po.productId);
-      if (prod) prod.stock += po.qty;
+      if (prod) { prod.stock += po.qty; pushProductToApi(prod); }
       syncToMainWebsite(); renderMainContent(); lucide.createIcons();
       showToast(state.lang==='bn'?'স্টক সফলভাবে যুক্ত হয়েছে!':'Stock inward added to inventory!');
     }
@@ -960,21 +1293,35 @@
 
     // ==================== BUYER SERVICES ====================
     function renderBuyerServicesView() {
+      const custs = state.customers || [];
+      const subs = state.subscribers || [];
       return `
-        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-3">
-          <h2 class="text-sm font-bold text-slate-900">${t('menus')[9].label}</h2>
-          ${state.messages.map((m, idx) => `
-            <div class="p-3.5 rounded-xl bg-[#F9FAFB] border border-slate-200/70 space-y-2 text-xs">
-              <div class="flex items-center justify-between gap-3">
-                <div><div class="font-bold text-slate-900">${f(m,'buyer')}</div><div class="text-slate-600 mt-0.5">${f(m,'msg')}</div></div>
-                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold ${m.replied ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}">${m.replied ? t('repliedDone') : t('processing')}</span>
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-3">
+            <div class="flex items-center justify-between"><h2 class="text-sm font-bold text-slate-900">${t('menus')[9].label} (${n(state.messages.length)})</h2><span class="text-[11px] text-blue-600 font-semibold">${state.lang==='bn'?'আকিরা লাইভ চ্যাট সিঙ্কড':'Akira Live Chat Synced'}</span></div>
+            ${state.messages.map((m, idx) => `
+              <div class="p-3.5 rounded-xl bg-[#F9FAFB] border border-slate-200/70 space-y-2 text-xs">
+                <div class="flex items-center justify-between gap-3">
+                  <div><div class="font-bold text-slate-900">${f(m,'buyer')}</div><div class="text-slate-600 mt-0.5">${f(m,'msg')}</div></div>
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold ${m.replied ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}">${m.replied ? t('repliedDone') : t('processing')}</span>
+                </div>
+                <div class="flex gap-2">
+                  <input id="msg-in-${idx}" type="text" value="${(m.replyText||'').replace(/"/g,'&quot;')}" placeholder="${state.lang==='bn'?'উত্তর লিখুন...':'Write reply...'}" class="flex-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white outline-none" />
+                  <button type="button" onclick="sendBuyerReply(${idx})" class="px-3.5 py-1.5 rounded-xl bg-blue-600 text-white font-semibold">${t('replyBtn')}</button>
+                </div>
               </div>
-              <div class="flex gap-2">
-                <input id="msg-in-${idx}" type="text" value="${m.replyText||''}" placeholder="..." class="flex-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white outline-none" />
-                <button type="button" onclick="sendBuyerReply(${idx})" class="px-3.5 py-1.5 rounded-xl bg-blue-600 text-white font-semibold">${t('replyBtn')}</button>
-              </div>
+            `).join('')}
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-3 text-xs">
+              <h3 class="text-sm font-bold text-slate-900">${state.lang==='bn'?'নিবন্ধিত ক্রেতা':'Registered Customers'} (${n(custs.length)})</h3>
+              ${custs.length ? custs.map(c => `<div class="p-3 rounded-xl bg-[#F9FAFB] border border-slate-200/60 flex justify-between"><div><div class="font-bold text-slate-900">${c.name||'Buyer'}</div><div class="text-slate-500">${c.phone||''} ${c.email?'· '+c.email:''}</div></div><span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 font-semibold">Akira</span></div>`).join('') : `<div class="text-slate-400 py-3">${state.lang==='bn'?'এখনো কোনো ক্রেতা রেজিস্টার করেননি।':'No registered customers yet.'}</div>`}
             </div>
-          `).join('')}
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-3 text-xs">
+              <h3 class="text-sm font-bold text-slate-900">${state.lang==='bn'?'নিউজলেটার সাবস্ক্রাইবার':'Newsletter Subscribers'} (${n(subs.length)})</h3>
+              ${subs.length ? subs.map(em => `<div class="p-2.5 rounded-xl bg-[#F9FAFB] border border-slate-200/60 font-medium text-slate-700">${em}</div>`).join('') : `<div class="text-slate-400 py-3">${state.lang==='bn'?'এখনো কোনো সাবস্ক্রাইবার নেই।':'No subscribers yet.'}</div>`}
+            </div>
+          </div>
         </div>
       `;
     }
@@ -982,8 +1329,9 @@
       const inp = document.getElementById('msg-in-' + idx);
       state.messages[idx].replyText = inp ? inp.value : 'Sent';
       state.messages[idx].replied = true;
+      replyMessageOnApi(state.messages[idx].id, state.messages[idx].replyText);
+      syncToMainWebsite(state.lang==='bn'?'উত্তর আকিরা স্টোরফ্রন্টে পাঠানো হয়েছে!':'Reply synced to Akira storefront!', 'BUYER_REPLY');
       renderMainContent(); lucide.createIcons();
-      showToast(state.lang==='bn'?'ক্রেতাকে উত্তর পাঠানো হয়েছে':'Reply sent to buyer');
     }
 
     // ==================== LIVE STOREFRONT PREVIEW & WEBSITE SYNC ====================
@@ -1025,13 +1373,13 @@
 
     function renderShopSyncView() {
       const synced = state.products.filter(p => p.syncWeb && p.status === 'Published').length;
-      const sdkCode = `// Olshop Storefront Connector\nconst data = JSON.parse(localStorage.getItem('${SYNC_KEY}') || '{}');\nconst ch = new BroadcastChannel('olshop_sync');\nch.postMessage({ type: 'NEW_WEBSITE_ORDER', order: { id: 'WEB101', item: 'Chair Comfort', total: 4500, status: 'Processing' } });`;
+      const isConn = state.connectedStatus && state.connectedStatus.online; const sdkCode = `// Akira ↔ Olshop Live 4-Layer Sync Connector\nconst SYNC_KEY = '${SYNC_KEY}';\nconst ch = new BroadcastChannel('olshop_sync');\n// 1. Read synced products & vouchers:\nconst store = JSON.parse(localStorage.getItem(SYNC_KEY) || '{}');\n// 2. Push new order to Admin Panel:\nch.postMessage({ type: 'NEW_WEBSITE_ORDER', source: 'store', order: { id: 'ORD-BD-9999', customerName: 'Buyer', total: 650, status: 'Processing' } });\n// 3. Ping Admin to verify live link:\nch.postMessage({ type: 'SYNC_PING', source: 'store', ts: Date.now() });`;
       return `
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-5">
-          <div><h2 class="text-base font-bold text-slate-900">${t('syncHubTitle')}</h2><p class="text-xs text-slate-500 mt-0.5">${t('syncHubSub')}</p></div>
+          <div class="flex flex-wrap items-center justify-between gap-2"><div><h2 class="text-base font-bold text-slate-900">${t('syncHubTitle')}</h2><p class="text-xs text-slate-500 mt-0.5">${t('syncHubSub')}</p></div><div class="flex items-center gap-2"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold ${isConn ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-blue-50 text-blue-700 border border-blue-200'}"><span class="w-2 h-2 rounded-full ${isConn ? 'bg-emerald-500 animate-pulse' : 'bg-blue-500'}"></span>${isConn ? (state.lang==='bn' ? 'আকিরা লাইভ কানেক্টেড' : 'Akira Live Connected') : (state.lang==='bn' ? 'ব্রিজ প্রস্তুত (অপেক্ষমান)' : 'Bridge Ready (Standby)')}</span><button type="button" onclick="pingStorefront()" class="px-3 py-1 rounded-full bg-slate-900 text-white text-[11px] font-semibold">${state.lang==='bn' ? 'সংযোগ পরীক্ষা' : 'Test Link'}</button></div></div>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
             <div><label class="block font-semibold text-slate-600 mb-1">${t('webUrlLabel')}</label><input type="text" value="${state.apiConfig.websiteUrl}" onchange="state.apiConfig.websiteUrl=this.value" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
-            <div><label class="block font-semibold text-slate-600 mb-1">${t('webhookUrlLabel')}</label><input type="text" value="${state.apiConfig.webhookUrl}" onchange="state.apiConfig.webhookUrl=this.value" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
+            <div><label class="block font-semibold text-slate-600 mb-1">${state.lang==='bn'?'REST API বেস URL':'REST API Base URL'}</label><div class="flex gap-1.5"><input type="text" value="${state.apiConfig.apiBaseUrl}" onchange="state.apiConfig.apiBaseUrl=this.value" class="flex-1 px-3 py-2 rounded-xl border border-slate-200" /><button type="button" onclick="checkApiHealth(true)" class="px-2.5 py-2 rounded-xl ${state.apiOnline?'bg-emerald-600':'bg-slate-900'} text-white font-semibold shrink-0">${state.apiOnline?'API ON':'Check'}</button></div></div>
             <div><label class="block font-semibold text-slate-600 mb-1">${t('apiKeyLabel')}</label><input type="text" value="${state.apiConfig.apiKey}" onchange="state.apiConfig.apiKey=this.value" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-[#F9FAFB] border border-slate-200/70 text-xs">
@@ -1041,6 +1389,7 @@
             </div>
             <div class="flex flex-wrap gap-2">
               <button type="button" onclick="syncToMainWebsite(state.lang==='bn'?'ক্যাটালগ সিঙ্ক হয়েছে!':'Catalog synced!')" class="px-3.5 py-2 rounded-xl bg-blue-600 text-white font-semibold">${t('syncNowBtn')}</button>
+              <button type="button" onclick="try{window.open(state.apiConfig.websiteUrl||'akira_storefront_connected.html','_blank');}catch(e){} showToast(state.lang==='bn'?'একই ব্রাউজারে আকিরা স্টোরফ্রন্ট খুলুন':'Open Akira storefront in the same browser to sync live!');" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white font-semibold inline-flex items-center gap-1">${state.lang==='bn'?'আকিরা লাইভ খুলুন ↗':'Open Akira Live ↗'}</button>
               <button type="button" onclick="simulateWebsiteOrder()" class="px-3.5 py-2 rounded-xl bg-slate-900 text-white font-semibold">${t('testOrderBtn')}</button>
               <button type="button" onclick="downloadConnectorJS()" class="px-3.5 py-2 rounded-xl border border-blue-200 bg-blue-50 text-blue-700 font-semibold">${t('downloadSdkBtn')}</button>
               <button type="button" onclick="exportStoreJSON()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white font-semibold">${t('exportJsonBtn')}</button>
@@ -1106,6 +1455,11 @@
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 space-y-4 max-w-xl text-xs">
           <h2 class="text-sm font-bold text-slate-900">${t('menus')[11].label}</h2>
           <div><label class="block font-semibold text-slate-600 mb-1">${t('brand')}</label><input type="text" value="${state.lang==='bn'?state.storeNameBn:state.storeName}" onchange="if(state.lang==='bn'){state.storeNameBn=this.value;}else{state.storeName=this.value;} showToast(state.lang==='bn'?'দোকানের নাম সংরক্ষিত হয়েছে':'Store name saved')" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            <div><label class="block font-semibold text-slate-600 mb-1">${state.lang==='bn'?'পেমেন্ট নম্বর':'Payment Number'}</label><input type="text" value="${state.storeConfig.paymentNumber}" onchange="state.storeConfig.paymentNumber=this.value; saveConfigOnApi(); syncToMainWebsite(state.lang==='bn'?'পেমেন্ট নম্বর সিঙ্ক হয়েছে':'Payment number synced');" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
+            <div><label class="block font-semibold text-slate-600 mb-1">${state.lang==='bn'?'ঢাকার ভেতরে ডেলিভারি (৳)':'Inside Dhaka (৳)'}</label><input type="number" value="${state.storeConfig.dhakaCharge}" onchange="state.storeConfig.dhakaCharge=Number(this.value||0); saveConfigOnApi(); syncToMainWebsite(state.lang==='bn'?'ডেলিভারি চার্জ সিঙ্ক হয়েছে':'Delivery charge synced');" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
+            <div><label class="block font-semibold text-slate-600 mb-1">${state.lang==='bn'?'ঢাকার বাইরে ডেলিভারি (৳)':'Outside Dhaka (৳)'}</label><input type="number" value="${state.storeConfig.outsideDhakaCharge}" onchange="state.storeConfig.outsideDhakaCharge=Number(this.value||0); saveConfigOnApi(); syncToMainWebsite(state.lang==='bn'?'ডেলিভারি চার্জ সিঙ্ক হয়েছে':'Delivery charge synced');" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
+          </div>
           <div><label class="block font-semibold text-slate-600 mb-1">${t('adminRole')}</label><input type="text" value="${state.lang==='bn'?state.adminNameBn:state.adminName}" onchange="if(state.lang==='bn'){state.adminNameBn=this.value;}else{state.adminName=this.value;} renderSidebar(); showToast(state.lang==='bn'?'অ্যাডমিন নাম সংরক্ষিত হয়েছে':'Admin name saved')" class="w-full px-3 py-2 rounded-xl border border-slate-200" /></div>
         </div>
       `;
@@ -1128,7 +1482,7 @@
     let toastTimer;
     function showToast(msg) { const r = document.getElementById('toast-root'); document.getElementById('toast-msg').textContent = msg; r.classList.remove('hidden'); r.classList.add('flex'); clearTimeout(toastTimer); toastTimer = setTimeout(() => { r.classList.add('hidden'); r.classList.remove('flex'); }, 2600); }
 
-    window.addEventListener('DOMContentLoaded', () => { syncToMainWebsite(); render(); });
+    window.addEventListener('DOMContentLoaded', () => { hydrateFromSharedStore(); syncToMainWebsite(); render(); setTimeout(() => { broadcastSyncEvent('SYNC_PING', { ts: Date.now() }); checkApiHealth(false); connectAdminRealtimeStream(); }, 400); });
   </script>
 </body>
 </html>
